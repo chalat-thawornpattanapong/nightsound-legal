@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BedHush — Privacy Policy / นโยบายความเป็นส่วนตัว</title>
+  <style>
+    :root {
+      color-scheme: dark light;
+      --bg: #0b0f14;
+      --card: #121821;
+      --border: #232b38;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #4cc3f7;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --border: #d8e0ec;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #0369a1;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Thai", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 64px; }
+    nav { margin-bottom: 20px; font-size: 0.92rem; }
+    nav a { color: var(--accent); text-decoration: none; margin-right: 16px; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.6rem; }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 22px; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav>
+      <a href="./index.html">← Home</a>
+      <a href="#thai">ภาษาไทย</a>
+      <a href="#english">English</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./support.html">Support</a>
+    </nav>
+
+    <h1>BedHush — Privacy Policy / นโยบายความเป็นส่วนตัว</h1>
+    <p class="meta">App: <strong>BedHush</strong> (<code>com.tanglabs.nightsound</code>) · Effective Date: December 24, 2026 · Data Controller Contact: <a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a></p>
+
+    <section id="thai">
+      <h2>ภาษาไทย (สรุปชัดเจนตาม พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล PDPA)</h2>
+      <p><strong>1. ประมวลผลเสียงบนเครื่อง 100% (On-Device Offline)</strong><br>
+      BedHush ออกแบบมาเพื่อฟังและวิเคราะห์เสียงตอนนอน (เสียงคล้ายกรน เสียงคล้ายไอ และบันทึกอาการหลังตื่น) <strong>บนมือถือของคุณทั้งหมดแบบออฟไลน์</strong> แอปไม่มีระบบบัญชีผู้ใช้ ไม่มีโฆษณา ไม่อัปโหลดไฟล์เสียงขึ้นคลาวด์โดยอัตโนมัติ และปิดการสำรองข้อมูลขึ้นคลาวด์ของ Android (<code>allowBackup=false</code>) เพื่อไม่ให้ไฟล์เสียงห้องนอนและฐานข้อมูลหลุดออกจากเครื่อง</p>
+
+      <p><strong>2. สิทธิ์ที่แอปใช้งานและเหตุผล</strong></p>
+      <ul>
+        <li><strong>ไมโครโฟน (<code>RECORD_AUDIO</code>) และบริการเบื้องหน้า (<code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> ใช้เฉพาะเมื่อคุณกดปุ่มเริ่มฟังเสียงตอนนอนด้วยตัวเอง เพื่อให้ระบบฟังและวิเคราะห์เสียงได้อย่างต่อเนื่องขณะปิดหน้าจอ โดยมีแถบแจ้งเตือนแสดงสถานะตลอดเวลา</li>
+        <li><strong>การแจ้งเตือน (<code>POST_NOTIFICATIONS</code>):</strong> ใช้แสดงแถบสถานะว่ากำลังฟังเสียงอยู่และปุ่มหยุดฟังเสียง</li>
+        <li><strong>พื้นที่จัดเก็บในเครื่อง:</strong> บันทึกเฉพาะคลิปสั้น (ไม่เกิน 15 วินาทีต่อคลิป) และสรุปรายคืนไว้ในพื้นที่ส่วนตัวของแอป และมีระบบ<strong>ลบไฟล์เสียงคลิปที่เก่ากว่า 30 วันโดยอัตโนมัติ</strong> (คงเฉพาะตัวเลขสรุปและกราฟเวลาไว้) หรือคุณสามารถกดลบข้อมูลรายคืนได้เองทุกเมื่อ</li>
+      </ul>
+
+      <p><strong>3. ความยินยอมโดยชัดแจ้งสำหรับผู้ทดสอบ Closed Beta (PDPA มาตรา 19 และมาตรา 26)</strong><br>
+      หากคุณเข้าร่วมรอบทดสอบ Closed Beta และ<strong>เลือกเปิดโหมดช่วยพัฒนาการจับเสียงกัดฟันด้วยตัวเอง</strong> แอปจะไม่ส่งไฟล์ใดๆ โดยอัตโนมัติ คุณจะต้องฟังตรวจคลิป กดยืนยันความยินยอมโดยชัดแจ้ง (แยกจากเงื่อนไขทั่วไป) และยืนยันว่าไม่มีเสียงบุคคลอื่นที่ไม่ได้ยินยอม จากนั้นจึงกดส่งชุดคลิปทดสอบด้วยตัวเองผ่านแอปอีเมลหรือระบบแชร์ของเครื่อง</p>
+      <ul>
+        <li><strong>ผู้ควบคุมข้อมูลส่วนบุคคล:</strong> ผู้พัฒนา BedHush (ติดต่อ <a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a>)</li>
+        <li><strong>ข้อมูลที่รวมในชุดคลิปทดสอบ:</strong> เฉพาะคลิปเสียงที่ติ๊กเลือก (ไม่รวมคลิปเสียงไอ), วันเวลาเริ่มนอน, ผลเช็กอาการตอนตื่น (เฝือกสบฟัน/ความเมื่อยกราม หากกรอกไว้), ข้อมูลคนนอนในห้องและจุดวางมือถือ (หากเลือกไว้), ยี่ห้อและรุ่นมือถือ, เวอร์ชัน Android, สรุปแบตเตอรี่และระดับพื้นเสียงห้อง, และรหัสสุ่มไม่ระบุตัวตนภายในไฟล์เพื่อจัดกลุ่มและใช้ค้นหาตอนขอลบ (ไม่มีชื่อ อีเมล หรือรหัสฮาร์ดแวร์ในไฟล์แนบ)</li>
+        <li><strong>รายงานปัญหาการใช้งาน (ไม่รวมเสียงตอนนอน):</strong> หากคุณกดแจ้งปัญหาด้วยตัวเอง แอปจะแนบเฉพาะวันเวลาและระยะเวลาการบันทึกย้อนหลังสูงสุด 14 คืนล่าสุด, ยี่ห้อและรุ่นมือถือ, เวอร์ชัน Android, เวอร์ชันแอป, สรุปแบตเตอรี่และระดับพื้นเสียงห้อง, สาเหตุการหยุด และตัวเลขสรุปการทำงานและจำนวนเสียง <strong>ไม่มีไฟล์เสียงตอนนอน ไม่มีข้อมูลคนนอน/จุดวางมือถือ ไม่มีรหัสกลุ่มคลิปทดสอบ และไม่มีชื่อหรืออีเมลในไฟล์แนบ</strong> เก็บไว้เพื่อแก้ปัญหาเท่านั้นและลบภายใน 90 วัน (หรือเร็วกว่านั้นเมื่อแจ้งขอลบทางอีเมล)</li>
+        <li><strong>วัตถุประสงค์และขอบเขตการใช้งานคลิปเสียง:</strong> ใช้เฉพาะการวิจัย ฝึก และปรับปรุงความแม่นยำของระบบคัดแยกเสียงบนเครื่องแบบส่วนตัว (<strong>ไม่นำไปเผยแพร่สู่สาธารณะ ไม่ขาย และไม่แชร์ให้บุคคลที่สาม</strong>)</li>
+        <li><strong>ระยะเวลาการเก็บรักษาคลิปเสียง:</strong> เก็บไว้ในคลังวิจัยส่วนตัวของผู้พัฒนาไม่เกิน 24 เดือน หรือจนกว่าคุณจะแจ้งขอถอนความยินยอมและลบข้อมูล</li>
+        <li><strong>วิธีถอนความยินยอมและขอลบข้อมูล (PDPA มาตรา 19):</strong> คุณสามารถกดปุ่ม <strong>"ขอลบคลิปที่เคยแชร์"</strong> ในหน้า <strong>ส่งคลิปช่วยพัฒนาแอป</strong> ของแอป เพื่อเปิดอีเมลขอลบข้อมูลไปยัง <a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a> พร้อมรหัสช่วยค้นหาของเครื่องนี้โดยอัตโนมัติ เราจะลบคลิปทั้งหมดที่ตรงกันออกจากคลังวิจัยและสำเนาอีเมลภายใน 14 วัน <em>(หมายเหตุ: เนื่องจากแอปปิดการสำรองข้อมูลขึ้นคลาวด์ ปุ่มนี้ใช้ได้ก่อนลบแอป/เปลี่ยนเครื่อง หากลบแอปไปแล้วกรุณาส่งต่ออีเมลเดิมที่เคยส่งพร้อมไฟล์แนบ หรือแจ้งวันที่ที่ส่งแทน)</em> ทั้งนี้การถอนความยินยอมจะหยุดการใช้งานคลิปในรอบฝึกถัดไปและไม่กระทบต่อความชอบด้วยกฎหมายของการประมวลผลก่อนหน้าหรือค่าน้ำหนักโมเดลที่ฝึกเสร็จสิ้นไปแล้ว</li>
+        <li><strong>ข้อควรทราบเรื่องช่องทางแชร์:</strong> เมื่อคุณเลือกส่งไฟล์ด้วยตัวเองผ่าน Gmail, LINE หรือ Google Drive ไฟล์จะถูกส่งผ่านบริการของแพลตฟอร์มที่คุณเลือก ผู้พัฒนาจะดาวน์โหลดเข้าพื้นที่วิจัยออฟไลน์และลบสำเนาในกล่องจดหมายทันทีหลังนำเข้า</li>
+      </ul>
+
+      <p><strong>4. ความเป็นส่วนตัวของเด็ก</strong><br>
+      BedHush ออกแบบมาสำหรับผู้ใหญ่เพื่อติดตามสุขภาวะการนอนส่วนบุคคล และไม่ได้มุ่งเป้าให้เด็กอายุต่ำกว่า 13 ปีใช้งาน</p>
+    </section>
+
+    <section id="english">
+      <h2>English Privacy Policy</h2>
+      <p><strong>1. 100% On-Device Offline Audio Processing</strong><br>
+      BedHush (<code>com.tanglabs.nightsound</code>) processes overnight sound monitoring (snore-like sounds, nighttime cough-like sounds, and morning self-reflection check-ins) <strong>strictly on your device</strong>. The app requires no account login, contains zero third-party ad SDKs, never automatically uploads bedroom audio to any cloud server, and disables Android cloud auto-backup and device-to-device transfer (<code>allowBackup=false</code>).</p>
+
+      <p><strong>2. Permissions &amp; Local Storage</strong></p>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>) &amp; Foreground Service (<code>FOREGROUND_SERVICE_MICROPHONE</code>):</strong> Activated only when you explicitly start a sleep session, allowing continuous screen-off listening with a persistent ongoing notification.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Displays live listening status and a quick Stop control.</li>
+        <li><strong>Local Clip Retention:</strong> Short audio clips (capped at 15 seconds each) and session logs stay inside private app storage. Audio clip files older than <strong>30 days</strong> are automatically pruned on-device while preserving nightly summary statistics and timelines. You may also delete any recorded night immediately at any time.</li>
+      </ul>
+
+      <p><strong>3. Optional Closed Beta Audio &amp; Issue Reports (Explicit, Revocable Consent)</strong><br>
+      In Closed Beta builds, volunteering to share labeled test clips or sending a non-audio issue report is strictly opt-in and user-initiated through your email or share app. Nothing is transmitted automatically.</p>
+      <ul>
+        <li><strong>Data Controller:</strong> BedHush Developer (<a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a>).</li>
+        <li><strong>What Shared Clip Bundles Include:</strong> Only the clips you check (cough clips excluded), bedtime date/time, optional morning check-in answers (mouthguard/jaw soreness), optional room notes (sleeping alone/with partner, bedside table/on mattress), phone brand and model, Android version, battery &amp; room noise-level summary, and an internal random anonymous code inside the file to organize or delete your clips (no name, email, or hardware ID inside the attached file).</li>
+        <li><strong>App Issue Reports (Zero Audio):</strong> Contains only start date/time and recorded duration for up to 14 recent nights, phone brand and model, Android version, app version, battery &amp; room noise-level summary, stop reasons, and nightly sound/technical counters — <strong>zero sleep audio, zero room notes, no test-clip grouping code, and no name or email inside the attached file</strong>. Used solely for troubleshooting and deleted within 90 days (or earlier upon email request).</li>
+        <li><strong>Purpose &amp; Retention (Audio Clips):</strong> Shared clips are used strictly to train and evaluate BedHush on-device sound detection (never published publicly, sold, or shared with third parties) and are retained in offline research storage for up to 24 months or until deletion is requested.</li>
+        <li><strong>How to Withdraw Consent &amp; Delete Clips:</strong> Tap <strong>"Request deletion of previously shared clips"</strong> inside the app's <strong>Share Clips to Help</strong> screen to open a pre-filled deletion email to <a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a> with this phone's anonymous lookup code; we delete all matching raw clips from our research archive and inbox within 14 days. <em>(Because cloud backup is turned off, this button works on the same app installation before uninstalling; if you already uninstalled the app, forward the original email you sent with its attachment or email the date you shared instead.)</em> Withdrawal prevents future training use while previously completed lawful model weights cannot be retroactively unlearned.</li>
+        <li><strong>Third-Party Share Channels:</strong> Because exports use your chosen email or share app (e.g., Gmail, LINE, Drive), transmission occurs under that app's terms; we purge inbox copies promptly after offline intake.</li>
+      </ul>
+
+      <p><strong>4. Children's Privacy</strong><br>
+      BedHush is intended for adults for personal sleep wellness awareness and is not directed to children under the age of 13.</p>
+
+      <p><strong>5. Contact &amp; Updates</strong><br>
+      For privacy inquiries, data deletion requests, or support, email <a href="mailto:gomang.tang@gmail.com" style="color:var(--accent)">gomang.tang@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>
